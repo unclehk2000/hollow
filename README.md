@@ -90,13 +90,17 @@ Otherwise it reads *none held: size the day*.
 
 ## Event clock and tally
 
-- **Event clock (pane):** today's running range from 18:00 (or its net move) against NFP-week days, days after FOMC or normal days at the same time of day. It shows the median path with 25–75% and 10–90% bands, in half-hour steps at today's ADR20. A NOW status reads *Above*, *Inside* or *Below* the middle half.
+- **Event clock (pane):** today's running range from 18:00 (or its net move) against NFP-week days, days after FOMC or normal days at the same time of day. It shows the median path with 25–75% and 10–90% bands, in half-hour steps sized to R × the day's multiplier (ADR20 with that off; see Rikugan blend). A NOW status reads *Above*, *Inside* or *Below* the middle half.
 - **Tally card:**
   - the last N days after FOMC: up and down closes and their average RTH gap;
   - where price sits in this week's and this month's range, by octant;
   - the next Hollow day.
 
   *The octant is a locator, not a tested signal.*
+
+## Rikugan blend (Dec 2026)
+
+The event clock is now sized by Rikugan's implied range, NQ + ES 1-minute: the day after FOMC runs **1.29R** (95% CI 1.10–1.43, 2018–24; 1.25R in 2025–26), the largest session in the calendar; NFP week Mon–Thu stays at 1.00R (0.96R in 2018–24, 1.10R in 2025–26: no effect). RTY and YM daily bars agree on the day after FOMC (1.16 / 1.17, then 1.14 / 1.14). R = c × the prior VIX9D close ÷ 100 ÷ √252 × the 18:00 open (Rikugan's c: NQ 1.55, ES 1.12, RTY 1.72, YM 1.13). On 2025–26 event days, R × the day's multiplier missed the session range by 0.18–0.32 (mean absolute log error) against 0.23–0.43 for ADR20 × the event's median. It needs Day = Trading day (18:00); other anchors keep ADR20. Full study and code: [hueco-mundo-research](https://github.com/unclehk2000/hueco-mundo-research).
 
 ## Settings
 
