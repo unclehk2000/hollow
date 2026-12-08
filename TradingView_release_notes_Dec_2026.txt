@@ -14,6 +14,7 @@ Every number below is NQ + ES 1-minute, fitted on 2018–24 and scored once on 2
 
 [b]█ UNDER THE HOOD[/b]
 • 0 errors and 0 warnings on TradingView's compiler (4 Dec 2026).
+• Date lists packed (2 characters a date), so the script stays inside TradingView's token limit.
 • Smaller compile: main body 57,626 → 39,840; largest block 7,782 → 6,448. Date lookups use binary search.
 • Settings rows line up again after TradingView's October input-alignment change.
 

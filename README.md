@@ -18,6 +18,8 @@ TradingView indicator, Pine Script v6. Open source under the Mozilla Public Lice
 
 The figures are pooled across NQ, ES and RTY: 329 NFP weeks (970 symbol-days) and 67 days after FOMC (196 symbol-days). A ✓ row held in 2018–24, again in 2025–26, and on each of the three markets. *It is a map of how these days usually behave, not a signal generator.*
 
+> Also runs as a module of **[Hueco Mundo](https://github.com/unclehk2000/hueco-mundo)**, the macro event terminal that puts Desgarrón, Gran Rey Cero, Vizard and Hollow on one TradingView chart (Dec 2026).
+
 ## What it draws on price
 
 - **NFP week's opening gap:** the prior week's last close and Sunday's 18:00 open, with their midpoint, drawn to the NFP release. Its midpoint traded by the release in 96% of NFP weeks.
